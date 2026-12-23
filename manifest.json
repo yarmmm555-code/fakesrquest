@@ -1,0 +1,8 @@
+{
+  "name": "FakeRequest",
+  "description": "طلب صداقة وهمي محلي (يظهر عندك بس)",
+  "authors": [{ "name": "me", "id": "0" }],
+  "main": "index.js",
+  "hash": "d9a4d5f7bec8a91f4c536e7f8091a2b3c4d5e6f708192031425a6b7c8d9eafb0",
+  "vendetta": { "icon": "ic_message" }
+}
